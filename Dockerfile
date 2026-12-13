@@ -1,9 +1,7 @@
 # Setup base
-FROM golang:1.27.3 AS base
+FROM golang:1.27.5 AS base
     WORKDIR /app
-    COPY ./go.sum ./
     COPY ./go.mod ./
-    RUN go mod download
     COPY src/cmd ./cmd
 
 # Setup builder
