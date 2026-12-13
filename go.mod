@@ -1,6 +1,6 @@
 module httpheartbeat/m/v2
 
-go 1.27.3
+go 1.27.5
 
 require go.uber.org/zap v1.28.0
 
