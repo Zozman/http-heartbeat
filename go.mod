@@ -1,3 +1,3 @@
-module httpheartbeat/m/v2
+module github.com/Zozman/http-heartbeat
 
 go 1.27.5
